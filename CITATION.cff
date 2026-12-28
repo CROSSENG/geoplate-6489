@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Se utilizar o GeoPlate 6489 em estudos técnicos ou acadêmicos, cite este repositório."
+title: "GeoPlate 6489: Interpretador Aberto e Simulador 3D WebGL de Prova de Carga em Placa (ABNT NBR 6489:2019)"
+version: "9.6"
+date-released: "2026-12-28"
+license: "MIT"
+repository-code: "https://github.com/CROSSENG/geoplate-6489"
+authors:
+  - name: "ROCHEN Engenharia"
