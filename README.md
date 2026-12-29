@@ -2,7 +2,6 @@
 
 **Simulador 3D Interativo e Interpretador Normativo de Prova de Carga em Placa (ABNT NBR 6489:2019)**
 
-![GeoPlate 6489 — Corte 3D e Bulbo de Boussinesq](docs/01_simulador_3d_bulbo.png)
 
 > **Guia ilustrado passo a passo:** consulte o [Manual de Uso com Prints](docs/MANUAL_DE_USO.md).
 
