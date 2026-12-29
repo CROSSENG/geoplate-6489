@@ -8,6 +8,17 @@
 
 `GeoPlate 6489` é uma ferramenta open-source, zero-instalação (roda 100% no navegador desktop e celular), construída com arquitetura modular limpa (`domain → physics → renderer/ui → app`) e protegida por um **Harness Gate determinístico de 6 estágios** (incluindo *Property-Based Testing* com 1.020 invariantes físicos e *Mutation Testing* com `23/23` mutantes mortos).
 
+
+## Interface e Modo Campo Real
+
+![GeoPlate 6489 v9.6: Simulador 3D de Prova de Carga em Placa](docs/assets/geoplate_3d_simulador.png)
+
+*Vista 3D interativa com placa rigida, bulbo de Boussinesq em corte e controle de estagios conforme ABNT NBR 6489:2019.*
+
+![GeoPlate 6489 v9.6: Modo Campo Real e Curva Carga x Recalque](docs/assets/geoplate_curva_campo.png)
+
+*Modo Campo Real: interpretacao de curvas carga x recalque (Van der Veen / NBR 6122) com ensaio real carregado.*
+
 ## O que a ferramenta faz (Modo Duplo)
 
 1. **Modo Campo Real (Semiprofissional · Determinístico):**
@@ -59,10 +70,6 @@ python3 build.py --out-html index.html
 
 Distribuído sob licença [MIT](LICENSE).
 
+## Aviso Tecnico e Licenca (MIT / As-Is)
 
-## Governança, Auditoria e Limites (v9.6)
-
-- **Modo Campo Real:** interpreta curvas medidas em campo (ABNT NBR 6489:2019) com paridade de 0,01% frente ao cálculo manual (Van der Veen 1953 com R² na escala física e alerta automático para extrapolação > 1,50×).
-- **Modo Simulador = Estritamente Didático (As-Is):** modelos paramétricos clássicos apresentam desvios severos (+170% a +480%) em solos tropicais não saturados e colapsíveis sem curva característica (SWCC) medida e ensaio edométrico de inundação.
-- **Responsabilidade Técnica:** esta ferramenta é distribuída sob licença MIT em regime As-Is e **NÃO substitui** ensaio em campo (ABNT NBR 6489:2019), sondagem SPT (ABNT NBR 6484:2020) nem emissão de ART (Lei 6.496/77).
-- **Verificação Automática:** execute `node harness/run_gate.mjs` (0 dependências externas em produção).
+Software distribuido sob licenca MIT, no estado em que se encontra (As-Is), para fins didaticos, de pesquisa e verificacao preliminar. A interpretacao geotecnica e o dimensionamento de fundacoes exigem ensaios de campo (ABNT NBR 6489:2019 e ABNT NBR 6484:2020), projeto conforme ABNT NBR 6122:2019 (Em1:2022) e responsabilidade tecnica com ART (Lei 6.496/77).
